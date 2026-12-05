@@ -1,7 +1,6 @@
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicInteger;
 
-// DO NOT MODIFY - test harness helper that simulates 40ms start-up work and counts initializations
 public final class ExpensiveInit {
     private static final ConcurrentHashMap<Class<?>, AtomicInteger> INIT_COUNTS = new ConcurrentHashMap<>();
 

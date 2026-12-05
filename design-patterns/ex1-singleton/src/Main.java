@@ -12,7 +12,6 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.CyclicBarrier;
 import java.util.function.Supplier;
 
-// DO NOT MODIFY - self-checking test harness
 public class Main {
     public static void main(String[] args) throws Exception {
         testCounterStore();

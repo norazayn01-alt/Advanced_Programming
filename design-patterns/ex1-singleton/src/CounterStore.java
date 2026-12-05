@@ -2,9 +2,7 @@ import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.LongAdder;
 
-/**
- * Thread-safe, per-key non-contending counter store backed by ConcurrentHashMap and LongAdder.
- */
+
 public final class CounterStore {
     private final ConcurrentHashMap<String, LongAdder> counters = new ConcurrentHashMap<>();
 

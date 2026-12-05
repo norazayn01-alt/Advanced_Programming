@@ -1,6 +1,3 @@
-/**
- * Enum-based MetricsRegistry singleton.
- */
 public enum EnumMetricsRegistry implements MetricsRegistry {
     INSTANCE;
 

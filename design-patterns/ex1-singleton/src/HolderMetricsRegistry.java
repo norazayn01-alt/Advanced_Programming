@@ -2,9 +2,7 @@ import java.io.Serial;
 import java.io.Serializable;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/**
- * Lazy singleton MetricsRegistry using the initialization-on-demand holder idiom.
- */
+
 public final class HolderMetricsRegistry implements MetricsRegistry, Serializable {
     @Serial
     private static final long serialVersionUID = 1L;

@@ -1,8 +1,5 @@
 import java.util.Objects;
 
-/**
- * CheckoutService decoupled from global singletons via constructor injection.
- */
 public class CheckoutService {
     private final MetricsRegistry metrics;
 

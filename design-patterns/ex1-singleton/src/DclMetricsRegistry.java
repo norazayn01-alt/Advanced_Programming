@@ -1,10 +1,6 @@
 import java.io.Serial;
 import java.io.Serializable;
 
-/**
- * Lazy singleton MetricsRegistry using volatile double-checked locking,
- * serialization preservation, reflection defense, and a testing reset hook.
- */
 public final class DclMetricsRegistry implements MetricsRegistry, Serializable {
     @Serial
     private static final long serialVersionUID = 1L;
