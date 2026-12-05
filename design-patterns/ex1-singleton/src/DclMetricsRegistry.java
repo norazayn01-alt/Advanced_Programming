@@ -29,9 +29,7 @@ public final class DclMetricsRegistry implements MetricsRegistry, Serializable {
         return local;
     }
 
-    /**
-     * Stretch: resets the singleton reference for isolated tests.
-     */
+
     public static void resetForTesting() {
         synchronized (DclMetricsRegistry.class) {
             instance = null;
