@@ -6,7 +6,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.concurrent.CyclicBarrier;
 
-// DO NOT MODIFY - self-checking test harness
 public class Main {
     public static void main(String[] args) throws Exception {
         testValidation();

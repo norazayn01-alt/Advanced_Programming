@@ -1,6 +1,5 @@
 import java.util.List;
 
-// DO NOT MODIFY
 public record OrderRequest(
         String requestId,
         String customerId,

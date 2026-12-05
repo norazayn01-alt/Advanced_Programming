@@ -1,4 +1,3 @@
-// DO NOT MODIFY
 public enum OrderStatus {
     CONFIRMED,
     OUT_OF_STOCK,

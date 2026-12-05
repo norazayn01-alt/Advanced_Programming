@@ -5,10 +5,7 @@ import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ExecutionException;
 
-/**
- * Facade coordinating inventory, payment, shipping, and notification with
- * reverse compensation and per-requestId concurrency-safe idempotency.
- */
+
 public class OrderFacade {
     private final InventoryService inventory;
     private final PaymentService payment;
