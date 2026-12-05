@@ -7,10 +7,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.stream.Stream;
 import java.util.stream.StreamSupport;
 
-/**
- * Single-use lazy adapter exposing LegacyRecordCursor as Iterable<Entry> and Stream<Entry>,
- * ensuring the underlying cursor is closed at most once on exhaustion, stream close, or adapter close.
- */
+
 public class CursorAdapter implements Iterable<Entry>, AutoCloseable {
     private final LegacyRecordCursor cursor;
     private final AtomicBoolean used = new AtomicBoolean(false);
