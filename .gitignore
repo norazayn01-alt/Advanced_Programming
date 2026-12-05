@@ -1,0 +1,15 @@
+# Compiled Java output
+**/out/
+out/
+*.class
+
+# OS files
+.DS_Store
+
+# IntelliJ IDEA user-specific state (keep modules.xml, misc.xml, and *.iml for shared setup)
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/
+.idea/dictionaries/
+.idea/httpRequests/
