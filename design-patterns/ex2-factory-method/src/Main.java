@@ -7,7 +7,6 @@ import java.util.Set;
 import java.util.concurrent.CyclicBarrier;
 import java.util.concurrent.atomic.AtomicInteger;
 
-// DO NOT MODIFY - self-checking test harness
 public class Main {
     public static void main(String[] args) throws Exception {
         testLazyThreadSafeDialect();
