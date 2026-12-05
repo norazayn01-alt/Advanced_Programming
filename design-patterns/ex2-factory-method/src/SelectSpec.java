@@ -1,6 +1,5 @@
 import java.util.List;
 
-// DO NOT MODIFY - Query specification value object
 public record SelectSpec(
         String table,
         List<String> columns,

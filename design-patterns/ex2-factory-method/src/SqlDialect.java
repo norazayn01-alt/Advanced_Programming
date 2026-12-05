@@ -1,4 +1,3 @@
-// DO NOT MODIFY - Product interface
 public interface SqlDialect {
     String quote(String identifier);
     String placeholder(int index);

@@ -6,9 +6,7 @@ import java.util.TreeSet;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Supplier;
 
-/**
- * Thread-safe registry mapping dialect names to QueryBuilder factories.
- */
+
 public final class QueryBuilders {
     private static final ConcurrentHashMap<String, Supplier<QueryBuilder>> REGISTRY = new ConcurrentHashMap<>();
 
@@ -21,18 +19,14 @@ public final class QueryBuilders {
     private QueryBuilders() {
     }
 
-    /**
-     * Registers a factory under the normalized (trimmed, lower-case) dialect name.
-     */
+
     public static void register(String name, Supplier<QueryBuilder> factory) {
         String key = normalize(name);
         Objects.requireNonNull(factory, "factory must not be null");
         REGISTRY.put(key, factory);
     }
 
-    /**
-     * Returns a new QueryBuilder instance for the given dialect name.
-     */
+
     public static QueryBuilder forName(String name) {
         String key = normalize(name);
         Supplier<QueryBuilder> factory = REGISTRY.get(key);
@@ -42,9 +36,7 @@ public final class QueryBuilders {
         return Objects.requireNonNull(factory.get(), "Registered factory returned null for: " + key);
     }
 
-    /**
-     * Returns an unmodifiable snapshot of registered dialect names.
-     */
+
     public static Set<String> names() {
         return Collections.unmodifiableSet(new TreeSet<>(REGISTRY.keySet()));
     }

@@ -2,26 +2,18 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-/**
- * Creator in the Factory Method pattern.
- * Defines dialect-agnostic SQL template methods (select, insert, upsert)
- * and delegates dialect creation to concrete subclasses via createDialect().
- */
+
 public abstract class QueryBuilder {
     private volatile SqlDialect cachedDialect;
 
     protected abstract SqlDialect createDialect();
 
-    /**
-     * Optional factory hook for the stretch upsert capability.
-     */
+
     protected UpsertDialect createUpsertDialect() {
         return null;
     }
 
-    /**
-     * Lazily obtains and caches the dialect once per builder instance in a thread-safe manner.
-     */
+
     public final SqlDialect dialect() {
         SqlDialect local = cachedDialect;
         if (local == null) {
@@ -102,9 +94,7 @@ public abstract class QueryBuilder {
                 + " VALUES (" + String.join(", ", placeholders) + ")";
     }
 
-    /**
-     * Stretch template method delegating dialect-specific UPSERT generation to UpsertDialect.
-     */
+
     public final String upsert(String table, List<String> keyColumns, List<String> valueColumns) {
         if (table == null || table.isBlank()) {
             throw new IllegalArgumentException("table must not be blank");
