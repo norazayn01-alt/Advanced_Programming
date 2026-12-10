@@ -2,7 +2,6 @@ import java.util.Objects;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
 
-/** PART C - a protection proxy enforcing role-based access and pre-subject auditing. */
 public class AccessControlBlobStore implements BlobStore {
     private final BlobStore subject;
     private final Supplier<Role> currentRole;

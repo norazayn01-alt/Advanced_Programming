@@ -4,7 +4,6 @@ import java.lang.reflect.Proxy;
 import java.util.Objects;
 import java.util.function.Predicate;
 
-/** PART D - a dynamic proxy factory adding retry behavior for any interface. */
 public final class Proxies {
     private Proxies() {
     }

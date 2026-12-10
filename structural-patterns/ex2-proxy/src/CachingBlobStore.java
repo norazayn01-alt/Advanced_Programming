@@ -8,7 +8,6 @@ import java.util.Objects;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.ExecutionException;
 
-/** PART A - a thread-safe LRU + byte-budget caching proxy with single-flight coalescing and write-epoch fencing. */
 public class CachingBlobStore implements BlobStore {
     private final BlobStore subject;
     private final int maxEntries;

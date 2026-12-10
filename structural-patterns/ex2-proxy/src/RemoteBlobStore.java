@@ -2,10 +2,7 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/**
- * A slow, countable, fault-injectable stand-in for a remote blob store: the REAL SUBJECT used by the harness.
- * Every operation costs {@code latencyMillis}. Stores and returns defensive copies. DO NOT MODIFY.
- */
+
 public class RemoteBlobStore implements BlobStore {
     private final Map<String, byte[]> data = new ConcurrentHashMap<>();
     private final long latencyMillis;

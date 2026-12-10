@@ -1,7 +1,6 @@
 import java.util.Objects;
 import java.util.function.Supplier;
 
-/** PART B - a virtual proxy that lazily creates the subject on first operation. */
 public class LazyBlobStore implements BlobStore {
     private final Supplier<? extends BlobStore> factory;
     private volatile BlobStore subject;

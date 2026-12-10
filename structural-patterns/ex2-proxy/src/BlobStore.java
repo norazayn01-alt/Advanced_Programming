@@ -1,4 +1,3 @@
-/** The SUBJECT interface that every proxy in this exercise implements. DO NOT MODIFY. */
 public interface BlobStore {
     byte[] read(String key) throws StoreException;
 

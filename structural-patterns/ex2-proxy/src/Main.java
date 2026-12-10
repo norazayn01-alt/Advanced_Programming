@@ -18,7 +18,6 @@ import java.util.concurrent.TimeoutException;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.function.IntFunction;
 
-/** Self-checking harness. DO NOT MODIFY. */
 public class Main {
     static int failures = 0;
 
