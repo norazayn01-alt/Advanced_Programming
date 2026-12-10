@@ -1,7 +1,6 @@
 import java.util.List;
 import java.util.stream.Collectors;
 
-/** Self-checking harness. DO NOT MODIFY. */
 public class Main {
     static int failures = 0;
 

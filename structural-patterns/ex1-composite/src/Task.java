@@ -1,6 +1,5 @@
 import java.util.stream.Stream;
 
-/** The LEAF. */
 public class Task extends AbstractPlanNode {
     private long costCents;
 

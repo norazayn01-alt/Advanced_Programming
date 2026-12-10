@@ -3,10 +3,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Optional;
 
-/**
- * Shared base for Task and Phase holding validated identity, parent link, iterative path(),
- * and atomic moveTo().
- */
+
 abstract class AbstractPlanNode implements PlanNode {
     private final String name;
     private Phase parent;
@@ -48,10 +45,7 @@ abstract class AbstractPlanNode implements PlanNode {
         return String.join("/", segments);
     }
 
-    /**
-     * Stretch: atomically moves this node into target; if target rejects the move,
-     * the node remains attached to its original parent unchanged.
-     */
+
     public final void moveTo(Phase target) {
         if (target == null) {
             throw new NullPointerException("target phase must not be null");

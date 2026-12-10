@@ -13,7 +13,6 @@ import java.util.Spliterators;
 import java.util.stream.Stream;
 import java.util.stream.StreamSupport;
 
-/** The COMPOSITE. */
 public class Phase extends AbstractPlanNode {
     private final Map<String, PlanNode> childrenByName = new LinkedHashMap<>();
     private final List<PlanNode> childList = new ArrayList<>();
