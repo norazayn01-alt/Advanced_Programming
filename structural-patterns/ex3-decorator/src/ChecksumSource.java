@@ -1,10 +1,7 @@
 import java.io.IOException;
 import java.util.zip.CRC32;
 
-/**
- * Decorator verifying a trailing 4-byte big-endian CRC-32 checksum without exposing
- * the trailer bytes to callers.
- */
+
 public class ChecksumSource extends FilterByteSource {
     private static final int TRAILER_SIZE = 4;
 

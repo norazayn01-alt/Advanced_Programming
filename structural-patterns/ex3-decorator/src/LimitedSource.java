@@ -1,6 +1,5 @@
 import java.io.IOException;
 
-/** Decorator enforcing a maximum byte limit and probing exactly one byte past the limit. */
 public class LimitedSource extends FilterByteSource {
     private final long maxBytes;
     private long remaining;

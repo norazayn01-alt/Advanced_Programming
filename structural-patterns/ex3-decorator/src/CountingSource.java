@@ -1,6 +1,5 @@
 import java.io.IOException;
 
-/** Decorator counting total bytes delivered to callers. */
 public class CountingSource extends FilterByteSource {
     private long bytesRead = 0L;
     private boolean eof = false;

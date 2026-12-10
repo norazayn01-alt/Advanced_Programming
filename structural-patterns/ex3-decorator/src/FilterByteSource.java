@@ -2,10 +2,6 @@ import java.io.IOException;
 import java.util.Objects;
 import java.util.Optional;
 
-/**
- * Package-private base class centralizing the ByteSource contract:
- * argument validation, len == 0 fast path, idempotent close(), and read-after-close error.
- */
 abstract class FilterByteSource implements ByteSource {
     protected final ByteSource delegate;
     private boolean closed = false;

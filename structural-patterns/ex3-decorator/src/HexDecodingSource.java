@@ -1,6 +1,5 @@
 import java.io.IOException;
 
-/** Decorator decoding ASCII hexadecimal text (ignoring ASCII whitespace) into raw bytes. */
 public class HexDecodingSource extends FilterByteSource {
     private final byte[] rawBuf = new byte[256];
     private int rawPos = 0;

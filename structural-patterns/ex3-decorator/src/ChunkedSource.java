@@ -1,9 +1,6 @@
 import java.io.IOException;
 
-/**
- * The CONCRETE COMPONENT used by the harness: serves an in-memory array, handing out at most {@code maxChunk} bytes
- * per call, and records how it is used. DO NOT MODIFY.
- */
+
 public class ChunkedSource implements ByteSource {
     private final byte[] data;
     private final int maxChunk;

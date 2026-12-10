@@ -7,7 +7,6 @@ import java.util.Random;
 import java.util.function.Function;
 import java.util.zip.CRC32;
 
-/** Self-checking harness. DO NOT MODIFY. */
 public class Main {
     static int failures = 0;
 
