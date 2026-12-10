@@ -2,11 +2,13 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/Advanced_Programming.iml" filepath="$PROJECT_DIR$/.idea/Advanced_Programming.iml" />
-      <module fileurl="file://$PROJECT_DIR$/ex1-singleton/ex1-singleton.iml" filepath="$PROJECT_DIR$/ex1-singleton/ex1-singleton.iml" />
-      <module fileurl="file://$PROJECT_DIR$/ex2-factory-method/ex2-factory-method.iml" filepath="$PROJECT_DIR$/ex2-factory-method/ex2-factory-method.iml" />
-      <module fileurl="file://$PROJECT_DIR$/ex3-facade/ex3-facade.iml" filepath="$PROJECT_DIR$/ex3-facade/ex3-facade.iml" />
-      <module fileurl="file://$PROJECT_DIR$/ex4-adapter/ex4-adapter.iml" filepath="$PROJECT_DIR$/ex4-adapter/ex4-adapter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/design-patterns/ex1-singleton/ex1-singleton.iml" filepath="$PROJECT_DIR$/design-patterns/ex1-singleton/ex1-singleton.iml" />
+      <module fileurl="file://$PROJECT_DIR$/design-patterns/ex2-factory-method/ex2-factory-method.iml" filepath="$PROJECT_DIR$/design-patterns/ex2-factory-method/ex2-factory-method.iml" />
+      <module fileurl="file://$PROJECT_DIR$/design-patterns/ex3-facade/ex3-facade.iml" filepath="$PROJECT_DIR$/design-patterns/ex3-facade/ex3-facade.iml" />
+      <module fileurl="file://$PROJECT_DIR$/design-patterns/ex4-adapter/ex4-adapter.iml" filepath="$PROJECT_DIR$/design-patterns/ex4-adapter/ex4-adapter.iml" />
+      <module fileurl="file://$PROJECT_DIR$/structural-patterns/ex1-composite/ex1-composite.iml" filepath="$PROJECT_DIR$/structural-patterns/ex1-composite/ex1-composite.iml" />
+      <module fileurl="file://$PROJECT_DIR$/structural-patterns/ex2-proxy/ex2-proxy.iml" filepath="$PROJECT_DIR$/structural-patterns/ex2-proxy/ex2-proxy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/structural-patterns/ex3-decorator/ex3-decorator.iml" filepath="$PROJECT_DIR$/structural-patterns/ex3-decorator/ex3-decorator.iml" />
     </modules>
   </component>
 </project>
